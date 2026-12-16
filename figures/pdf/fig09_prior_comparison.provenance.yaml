@@ -1,0 +1,10 @@
+date: "2026-12-10T10:19:25"
+command: "python -m figures 9 --out figures/pdf"
+mqnm_commit: "ec30ea034c98b0882ba5a29a6b5409f8a09f6f08"
+packages: {"numpy": "2.5.3", "scipy": "1.18.1", "qnm": "0.4.4"}
+config_sha256: "61f2ff106088d5db0f3c19b4e4162843c7c68929211cc7c70fba4bb1ae23d819"
+sources: [{"file": "figures/data/fig09_prior_comparison.npz", "sha256": "b859cb2d90cd1da5e1a578fa817bd0123bea218b28d4a2f7f5705a94d1ac9a92"}]
+config: {"network": ["ET-D"], "criteria": ["loo"], "prior": {"preset": ["pn", "ps", "jaxqualin"]}, "source": [{"label": "q = 1, chi_f = 0.7", "q": 1.0, "chi_f": 0.7}, {"label": "q = 2, chi_f = 0.95", "q": 2.0, "chi_f": 0.95}]}
+outputs:
+  - {file: fig09_prior_comparison.pdf, sha256: 1650fb1f0dc349e4d99921380f0473d22e075ba2189ef0fb9d7bee3c32a80a12}
+  - {file: fig09_prior_comparison.png, sha256: 54fafd0cc7759c07549c98439a53a5922540009e8af5fc7539007181cb0d328c}

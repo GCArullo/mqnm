@@ -1,0 +1,32 @@
+[project]
+name = "mqnm"
+version = "1.0.0"
+description = "Which quasinormal modes a black-hole ringdown measures"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Jaime Redondo-Yuste"}, {name = "Sophia Yi"}, {name = "Emanuele Berti"}]
+requires-python = ">=3.11"
+dependencies = ["numpy", "scipy", "matplotlib", "qnm", "pandas", "jaxqualin"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Astronomy",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+
+[project.scripts]
+mqnm = "mqnm.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest", "nbformat", "nbclient", "ipykernel"]
+nr = ["sxs", "h5py"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["mqnm*"]
+
+[tool.setuptools.package-data]
+mqnm = ["data/*", "data/*/*", "psds/*"]

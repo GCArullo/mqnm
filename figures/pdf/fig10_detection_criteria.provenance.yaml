@@ -1,0 +1,10 @@
+date: "2026-12-10T10:19:27"
+command: "python -m figures 10 --out figures/pdf"
+mqnm_commit: "ec30ea034c98b0882ba5a29a6b5409f8a09f6f08"
+packages: {"numpy": "2.5.3", "scipy": "1.18.1", "qnm": "0.4.4"}
+config_sha256: "fe2846505dd73802beb69b954d4f36c95817303852180ccef6ecfd73980fbd2b"
+sources: [{"file": "figures/data/fig10_detection_criteria.npz", "sha256": "ea9610cd0b0b5b58b073a7ee255a53b51921f6d94d64dd5806a247927cf61791"}]
+config: {"network": ["ET-D"], "criteria": ["loo", "bits", "exclude"], "source": [{"q": 3.0, "chi_f": 0.95}]}
+outputs:
+  - {file: fig10_detection_criteria.pdf, sha256: c419d40292a31a2044065685e2c8e25169fe433b21be482e58f9db20a010e594}
+  - {file: fig10_detection_criteria.png, sha256: 385077ccf7dbb823f63b83c5fcc41d171338b4b6cf1e84c8517ca2dbee43a268}

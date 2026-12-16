@@ -1,0 +1,10 @@
+date: "2026-12-10T10:19:03"
+command: "python -m figures 3 --out figures/pdf"
+mqnm_commit: "ec30ea034c98b0882ba5a29a6b5409f8a09f6f08"
+packages: {"numpy": "2.5.3", "scipy": "1.18.1", "qnm": "0.4.4"}
+config_sha256: "b2cbe3f3f588b8cbab346f46065b2bea3068c33a727b4e1c6f59d18c7bacbbbb"
+sources: [{"file": "figures/data/fig03_detected_modes.npz", "sha256": "037c3cf415d0887f49d2adea0b5be4609dc30e89638ed1e1f5674923b242be38"}]
+config: {"network": ["ET-D"], "criteria": ["loo"], "prior": {"preset": "pn", "e_ot": 10.0}, "source": [{"label": "equal mass", "q": 1.0, "chi_f": 0.7}, {"label": "unequal mass, rapid remnant", "q": 2.0, "chi_f": 0.95}]}
+outputs:
+  - {file: fig03_detected_modes.pdf, sha256: 19313d7589dbe502f8832cca0dedcdeb8e7f22a5c06f0b512e46ab2f67710f2a}
+  - {file: fig03_detected_modes.png, sha256: 141e00ce37f0c4b775177b8f9ad871b6990e279d2b768d68eac32b5788380e77}

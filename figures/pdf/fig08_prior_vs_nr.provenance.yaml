@@ -1,0 +1,10 @@
+date: "2026-12-10T10:19:22"
+command: "python -m figures 8 --out figures/pdf"
+mqnm_commit: "ec30ea034c98b0882ba5a29a6b5409f8a09f6f08"
+packages: {"numpy": "2.5.3", "scipy": "1.18.1", "qnm": "0.4.4"}
+config_sha256: "59f2982c57a7362292aef4b87a76803d892021e50de11836dd35a2292f062341"
+sources: [{"file": "figures/data/fig08_prior_vs_nr.npz", "sha256": "4ea3abb264778484776b6f905b7100aecae56c7d1debe4b8e50e877cd9f2952e"}]
+config: {"modes": ["220", "210", "320", "330", "440", "550", "221", "211", "200", "220'"], "e_ot": [5.0, 10.0, 20.0], "n_draw": 4000, "seed": 1, "bins": {"1": [1.0, 1.05], "3": [2.9, 3.1]}, "prior": {"preset": "pn"}}
+outputs:
+  - {file: fig08_prior_vs_nr.pdf, sha256: 5837829f677028f70d7e5878e03342002cfb72e07c811f1921edf63659d2cde4}
+  - {file: fig08_prior_vs_nr.png, sha256: 0a3ba5052cd54217aa7fcf416291fe2df4c151984bb77a39defbe9cdb176dc7e}

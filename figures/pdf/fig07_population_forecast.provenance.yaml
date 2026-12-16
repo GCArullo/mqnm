@@ -1,0 +1,10 @@
+date: "2026-12-10T10:19:19"
+command: "python -m figures 7 --out figures/pdf"
+mqnm_commit: "ec30ea034c98b0882ba5a29a6b5409f8a09f6f08"
+packages: {"numpy": "2.5.3", "scipy": "1.18.1", "qnm": "0.4.4"}
+config_sha256: "8547d3e13d054a61e672006e80f746faa6a3fe27d1f604207b7fa6ccb94b0e21"
+sources: [{"file": "figures/data/fig07_population_forecast.npz", "sha256": "0b11b5e56f2cd1e9e43395a5359c382ac7a428f1ba5aedd72c8e990138286be3"}]
+config: {"population": {"pools": ["Aplus", "ET", "CE40km", "LISA_popIII", "LISA_Q3-d", "LISA_Q3-nod"], "hyper": "gwtc5_md", "years": 1.0, "n_draws": 500}, "settings": {"t0": [5.0, 10.0, 20.0]}, "prior": {"preset": "pn"}}
+outputs:
+  - {file: fig07_population_forecast.pdf, sha256: f629967ae68e063eb282f75b9a85a45e0988f35656a98bb4572966f45ec8114e}
+  - {file: fig07_population_forecast.png, sha256: 0bb9f4eaf9c7d49cbd7611e5878843f51e052b53df84a309cb9f24b2754acc15}

@@ -1,0 +1,10 @@
+date: "2026-12-15T14:38:31"
+command: "python -m figures 6 --out figures/pdf"
+mqnm_commit: "8fea3f4c88e64f446750f53d233d41aeec57987f"
+packages: {"numpy": "2.3.5", "scipy": "1.18.1", "qnm": "0.4.4"}
+config_sha256: "f2ee5ac1d67d0c2211d610557aed0233e00f2d823497a25c6c698cae74fe751d"
+sources: [{"file": "figures/data/fig06_channels.npz", "sha256": "18b315dbc79305a1cab9251335fa05e84311734783b41204b3dc7a085c34d69c"}]
+config: {"source": [{"label": "$q = 1$, $\\chi_f = 0.7$", "network": "ET-D", "q": 1.0, "chi_f": 0.7, "mass": 65.8, "distance": 367.2}, {"label": "$q = 3$, $\\chi_{1,2} = 0.9$", "network": "ET-D", "q": 3.0, "chi": 0.9, "mass": 65.8, "distance": 440.0}]}
+outputs:
+  - {file: fig06_channels.pdf, sha256: 0559730cdd58a8e6b012eab74f69f5ebafb95eb3faa3f2c09ee6ecc609c67318}
+  - {file: fig06_channels.png, sha256: a1b2eb3e595e5b74815e6c5f61ba81c543e6c3adea034aa2324d80dbc8105f84}

@@ -1,0 +1,10 @@
+date: "2026-12-10T10:19:06"
+command: "python -m figures 4 --out figures/pdf"
+mqnm_commit: "ec30ea034c98b0882ba5a29a6b5409f8a09f6f08"
+packages: {"numpy": "2.5.3", "scipy": "1.18.1", "qnm": "0.4.4"}
+config_sha256: "3f6cfb906f9c2ed025331ab6866c298a2f9fd7da04bb61eaff034f44a8794866"
+sources: [{"file": "figures/data/fig04_binary_parameters.npz", "sha256": "93fc8aafa454a525fc7eda0afb8202cd8faab023ac8d3581f91f351432c697ea"}]
+config: {"network": ["ET-D"], "criteria": ["loo"], "settings": {"iota": [0.7853981633974483, 1.5707963267948966]}, "source": [{"q": {"logspace": [0, 1, 15]}, "chi": {"linspace": [-0.8, 0.95, 15]}}]}
+outputs:
+  - {file: fig04_binary_parameters.pdf, sha256: bd2c145d2bd148f7d1338aa17bbfa3e08ccb82a9a9d19f5338d913b9ed470b49}
+  - {file: fig04_binary_parameters.png, sha256: 81ad843373cd01d9067e1886007969e77a30c0640991c77317a95c6d09f63949}

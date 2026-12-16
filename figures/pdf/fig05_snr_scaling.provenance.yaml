@@ -1,0 +1,10 @@
+date: "2026-12-10T10:19:09"
+command: "python -m figures 5 --out figures/pdf"
+mqnm_commit: "ec30ea034c98b0882ba5a29a6b5409f8a09f6f08"
+packages: {"numpy": "2.5.3", "scipy": "1.18.1", "qnm": "0.4.4"}
+config_sha256: "519964a61c4fc6015446ca746f9298caa58c3cd9c83089fcecedbed2a26497a6"
+sources: [{"file": "figures/data/fig05_snr_scaling.npz", "sha256": "8908c9e410f70f15b0959840e4172ec144e1d4106c633ab91acf9881af240da5"}]
+config: {"network": ["ET-D"], "criteria": ["loo"], "settings": {"t0": [5.0, 10.0, 20.0]}, "prior": {"preset": "pn", "e_ot": [5.0, 10.0, 20.0]}, "source": [{"label": "$q = 1$, $\\chi_f = 0.69$", "q": 1.0}, {"label": "$q = 3$, $\\chi_f = 0.95$", "q": 3.0, "chi_f": 0.95}]}
+outputs:
+  - {file: fig05_snr_scaling.pdf, sha256: fdedb863d7aa419c12a88ccfbe47c0424939ec0b87cb241724c5b1828717e7fe}
+  - {file: fig05_snr_scaling.png, sha256: 045f95813e436796df6b2286dec81291f7392243272413f81740a3d5b5e50fb9}

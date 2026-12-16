@@ -1,0 +1,10 @@
+date: "2026-12-10T10:19:30"
+command: "python -m figures 11 --out figures/pdf"
+mqnm_commit: "ec30ea034c98b0882ba5a29a6b5409f8a09f6f08"
+packages: {"numpy": "2.5.3", "scipy": "1.18.1", "qnm": "0.4.4"}
+config_sha256: "ca0f95369cf76409682c0d39f87f83f617a3086dd4e2ee7fed1ead47da82702b"
+sources: [{"file": "figures/data/fig11_nr_validation.npz", "sha256": "f697b26652ed6b1bf5246602abc736c8b1d1ac5069f9eab4f9935cae6695aad4"}]
+config: {"network": ["ET-D"], "prior": {"preset": "pn"}, "injection": {"rho_220": [30, 55, 100, 170, 300, 550, 1000], "n_noise": 20, "n_ctrl": 4, "fail_factor": 3.0, "seed": 20261112, "exclude": ["200"]}}
+outputs:
+  - {file: fig11_nr_validation.pdf, sha256: a97bba5c1c41d87976ebe8ce9350c4c9930cc8cc3818329ba53ad1927aa027f0}
+  - {file: fig11_nr_validation.png, sha256: a3c7f2f10b6bf252877ffb27d90e3f3000613bd6e2d9f1e74ffd6d925a2ca89e}

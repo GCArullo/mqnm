@@ -1,0 +1,10 @@
+date: "2026-12-10T10:18:58"
+command: "python -m figures 1 --out figures/pdf"
+mqnm_commit: "ec30ea034c98b0882ba5a29a6b5409f8a09f6f08"
+packages: {"numpy": "2.5.3", "scipy": "1.18.1", "qnm": "0.4.4"}
+config_sha256: "9be2ef5d1d9820e4efe186ac7a5115ebc2d8a897ecd88097ad2e13d4f7c0d4a5"
+sources: [{"file": "figures/data/fig01_flowchart.npz", "sha256": "30cfe6e24e9bda5bacd1839ea1c4e1b9b35582d70fab647872db6524b9f89660"}]
+config: {"q": 1.0, "chi1": 0.0, "chi2": 0.0, "network": "ET-D", "prior": "pn", "iota": 0.78, "t0": 10.0, "n_ladder": 8, "violin_priors": ["pn", "ps", "jaxqualin"], "violin_modes": ["220", "221", "440"]}
+outputs:
+  - {file: fig01_flowchart.pdf, sha256: f18a6e9907e830eb6fdf8634882930bb0dfc563cab4552ca28a3882559cb0c9f}
+  - {file: fig01_flowchart.png, sha256: 15765d907bfe0c039986db8a1461e54e7ae821afd1cf3718eb495c8070cf9240}

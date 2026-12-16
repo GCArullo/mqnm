@@ -1,0 +1,9 @@
+date: "2026-12-15T14:38:28"
+command: "python -m figures 6 compute"
+mqnm_commit: "8fea3f4c88e64f446750f53d233d41aeec57987f"
+packages: {"numpy": "2.3.5", "scipy": "1.18.1", "qnm": "0.4.4"}
+config_sha256: "f2ee5ac1d67d0c2211d610557aed0233e00f2d823497a25c6c698cae74fe751d"
+sources: []
+config: {"source": [{"label": "$q = 1$, $\\chi_f = 0.7$", "network": "ET-D", "q": 1.0, "chi_f": 0.7, "mass": 65.8, "distance": 367.2}, {"label": "$q = 3$, $\\chi_{1,2} = 0.9$", "network": "ET-D", "q": 3.0, "chi": 0.9, "mass": 65.8, "distance": 440.0}]}
+outputs:
+  - {file: fig06_channels.npz, sha256: 18b315dbc79305a1cab9251335fa05e84311734783b41204b3dc7a085c34d69c}

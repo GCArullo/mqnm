@@ -1,0 +1,9 @@
+date: "2026-12-09T16:58:52"
+command: "python -m figures 8 compute"
+mqnm_commit: "351c26b81ae331e35a51f4c17d4a61b298019cfc"
+packages: {"numpy": "2.5.3", "scipy": "1.18.1", "qnm": "0.4.4"}
+config_sha256: "59f2982c57a7362292aef4b87a76803d892021e50de11836dd35a2292f062341"
+sources: [{"file": "mqnm/data/jaxqualin/SXS_results_latest.csv", "sha256": "38ec7486ec870756c9e17aa16059effe0bc93dda973fc4002e3ff774cd91f18d"}]
+config: {"modes": ["220", "210", "320", "330", "440", "550", "221", "211", "200", "220'"], "e_ot": [5.0, 10.0, 20.0], "n_draw": 4000, "seed": 1, "bins": {"1": [1.0, 1.05], "3": [2.9, 3.1]}, "prior": {"preset": "pn"}}
+outputs:
+  - {file: fig08_prior_vs_nr.npz, sha256: 4ea3abb264778484776b6f905b7100aecae56c7d1debe4b8e50e877cd9f2952e}

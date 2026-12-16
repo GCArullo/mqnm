@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+draft/
+results/
+notebooks/__marimo__/
+.DS_Store
+mqnm/LISA_Sensitivity/
+.jaxqualin_cache/
+sophia-plots/
+figs/
+build/
+dist/
