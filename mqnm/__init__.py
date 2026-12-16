@@ -9,7 +9,7 @@ from .spectrum import Label, mode_set
 
 __all__ = ["CRITERIA", "Criterion", "network", "Forecast", "Settings", "forecast", "rho_220", "PRESETS", "Prior",
            "Binary", "Label", "mode_set"]
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 from ._threads import limit_blas_threads as _limit_blas_threads
 
