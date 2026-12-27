@@ -45,6 +45,8 @@ in the closed interval, as in [pyRing](https://git.ligo.org/cbc-testinggr/pyring
 See [Siegel, Isi & Farr, Sec. III A](https://arxiv.org/pdf/2410.02704#page=7) for the motivation.
 A custom file without a `sample_rate` header uses the analysis Nyquist frequency.
 
+![ET-D strain PSD before and after patching at 3 Hz and 6553.6 Hz, with the upper edge enlarged](../../docs/et-d-psd-patch.png)
+
 The rate limits the PSD bandwidth on any grid. The default numerical step remains 0.1 final masses.
 To sample both the forecast and its reference SNR at the detector rate, use the same step in both windows.
 
