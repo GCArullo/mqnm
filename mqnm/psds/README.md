@@ -28,13 +28,14 @@ We reserve the last 20% for the roll-off of an assumed anti-alias low-pass, foll
 | O4 high | 16384 | 8192 | 61.04 µs | 10.21659 – 4995.378 |
 | A+ | 16384 | 8192 | 61.04 µs | 10 – 5000 |
 | CE 20 km, CE 40 km | 16384 | 8192 | 61.04 µs | 5 – 5000 |
-| ET-D | 32768 | 16384 | 30.52 µs | 3 – 10000 |
+| ET-D | 16384 | 8192 | 61.04 µs | 3 – 6553.6 |
 | LISA | 4 | 2 | 0.25 s | 0.0001 – 1 |
 
 [GWOSC O3](https://gwosc.org/O3/O3b/) and [O4](https://gwosc.org/O4/O4b/) supply LIGO strain at 16384 Hz.
-We adopt the same rate for A+. For [ET-D](https://apps.et-gw.eu/tds/?view_file=ET-0304B-22_ETSensitivityCurvesUsedForCoBA.pdf)
-and [CE](https://cosmicexplorer.org/sensitivity.html) we assume the smallest power-of-two rate that covers
-each supplied curve with the 20% margin. These are forecast choices. For LISA we use the
+We assume the same strain rate for A+, [CE](https://cosmicexplorer.org/sensitivity.html) and
+[ET-D](https://apps.et-gw.eu/tds/?view_file=ET-0304B-22_ETSensitivityCurvesUsedForCoBA.pdf).
+The ET-D curve extends to 10 kHz, so the 20% Nyquist margin sets its upper patch boundary at 6553.6 Hz.
+For LISA we use the
 [design telemetry rate and science band](https://lisa-simulation.pages.in2p3.fr/instrument/model/onboard-processing.html).
 
 The lower patch boundary is the larger of `f_low` and the first table frequency. The upper boundary is the
